@@ -1,0 +1,166 @@
+{
+  "sharedGangRoleId": "1575954804096901170",
+  "gangs": [
+    {
+      "name": "Gang 01",
+      "gangRoleId": "1573769221828124730",
+      "leaderRoleId": "1573769221836640326",
+      "coLeaderRoleId": "1573769221828124732",
+      "managerRoleId": "1573769221828124731"
+    },
+    {
+      "name": "Gang 02",
+      "gangRoleId": "1575996237109530744",
+      "leaderRoleId": "1573769221828124725",
+      "coLeaderRoleId": "1573769221828124724",
+      "managerRoleId": "1575996510754177216"
+    },
+    {
+      "name": "Gang 03",
+      "gangRoleId": "1573769221802950696",
+      "leaderRoleId": "1573769221802950699",
+      "coLeaderRoleId": "1573769221802950698",
+      "managerRoleId": "1573769221802950697"
+    },
+    {
+      "name": "Gang 04",
+      "gangRoleId": "1573769221769265337",
+      "leaderRoleId": "1573769221769265340",
+      "coLeaderRoleId": "1573769221769265339",
+      "managerRoleId": "1573769221769265338"
+    },
+    {
+      "name": "NEXT",
+      "gangRoleId": "1573769221739909231",
+      "leaderRoleId": "1573769221739909234",
+      "coLeaderRoleId": "1573769221739909233",
+      "managerRoleId": "1573769221739909232"
+    },
+    {
+      "name": "Gang 06",
+      "gangRoleId": "1575996867114836049",
+      "leaderRoleId": "1573769221739909230",
+      "coLeaderRoleId": "1573769221739909229",
+      "managerRoleId": "1573769221739909228"
+    },
+    {
+      "name": "Gang 07",
+      "gangRoleId": "1573769221719203918",
+      "leaderRoleId": "1573769221739909226",
+      "coLeaderRoleId": "1573769221739909225",
+      "managerRoleId": "1573769221719203919"
+    },
+    {
+      "name": "Gang 08",
+      "gangRoleId": "1573769221719203914",
+      "leaderRoleId": "1573769221719203917",
+      "coLeaderRoleId": "1577481996949655592",
+      "managerRoleId": "1573769221719203915"
+    },
+    {
+      "name": "Gang 09",
+      "gangRoleId": "1575999980097904811",
+      "leaderRoleId": "1576000621482348675",
+      "coLeaderRoleId": "1576000356326969375",
+      "managerRoleId": "1576000126579904633"
+    },
+    {
+      "name": "Gang 10",
+      "gangRoleId": "1576005248479133847",
+      "leaderRoleId": "1576004756646797363",
+      "coLeaderRoleId": "1576004900775796896",
+      "managerRoleId": "1576005173661278218"
+    },
+    {
+      "name": "Gang 11",
+      "gangRoleId": "1576011948297027626",
+      "leaderRoleId": "1576011817799651478",
+      "coLeaderRoleId": "1576011875819331654",
+      "managerRoleId": "1576011912162840757"
+    },
+    {
+      "name": "Gang 12",
+      "gangRoleId": "1576013454043783199",
+      "leaderRoleId": "1576013343037202493",
+      "coLeaderRoleId": "1576013434854576259",
+      "managerRoleId": "1576013445994647643"
+    },
+    {
+      "name": "Gang 13",
+      "gangRoleId": "1576013923541450863",
+      "leaderRoleId": "1576013894860673175",
+      "coLeaderRoleId": "1576013902427197441",
+      "managerRoleId": "1576013910262288595"
+    },
+    {
+      "name": "Gang 14",
+      "gangRoleId": "1576695758558863441",
+      "leaderRoleId": "1576695734408061119",
+      "coLeaderRoleId": "1576695743417155804",
+      "managerRoleId": "1576695751269027902"
+    },
+    {
+      "name": "Gang 15",
+      "gangRoleId": "1576017025359159346",
+      "leaderRoleId": "1576016976797507676",
+      "coLeaderRoleId": "1576016995684458667",
+      "managerRoleId": "1576017011337855088"
+    },
+    {
+      "name": "Gang 16",
+      "gangRoleId": "1576262300191559752",
+      "leaderRoleId": "1576262274169966714",
+      "coLeaderRoleId": "1576262285171884313",
+      "managerRoleId": "1576262293275156520"
+    },
+    {
+      "name": "Gang 17",
+      "gangRoleId": "1578891595510718606",
+      "leaderRoleId": "1578891572739579975",
+      "coLeaderRoleId": "1578891578796417145",
+      "managerRoleId": "1578891587939868742"
+    },
+    {
+      "name": "Gang 18",
+      "gangRoleId": "1578975526972948571",
+      "leaderRoleId": "1578975505829470308",
+      "coLeaderRoleId": "1578975512485953628",
+      "managerRoleId": "1578975519225942156"
+    },
+    {
+      "name": "Gang 19",
+      "gangRoleId": "1579098527626166413",
+      "leaderRoleId": "1579098535306207292",
+      "coLeaderRoleId": "1579098541824020520",
+      "managerRoleId": "1579098550007238746"
+    },
+    {
+      "name": "Gang 20",
+      "gangRoleId": "1579102730381697084",
+      "leaderRoleId": "1579102709800374292",
+      "coLeaderRoleId": "1579102717283139584",
+      "managerRoleId": "1579102723985510400"
+    },
+    {
+      "name": "Gang 21",
+      "gangRoleId": "1579108165335654450",
+      "leaderRoleId": "1579108143970123897",
+      "coLeaderRoleId": "1579108150265774281",
+      "managerRoleId": "1579108157660340355"
+    },
+    {
+      "name": "Gang 22",
+      "gangRoleId": "1579111378965233684",
+      "leaderRoleId": "1579111349752041624",
+      "coLeaderRoleId": "1579111355548569660",
+      "managerRoleId": "1579111362678759586"
+    },
+    {
+      "name": "Gang 23",
+      "gangRoleId": "1579114554481315992",
+      "leaderRoleId": "1579114532037468311",
+      "coLeaderRoleId": "1579114537536454726",
+      "managerRoleId": "1579114543529988096"
+    }
+  ]
+}
